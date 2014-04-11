@@ -5,12 +5,10 @@ This page can be referenced for local environment configuration steps that may b
 
 This is a step that is needed to make HTTPS requests from a Sandbox to the Geoserver REST API through geoserver-manager.  This is a fix for local systems only.  Server deployment will require further testing.
 
-1. Export an existing certificate from the git project:
+1. The file tomcat.crt should already be included in the GIT repository, but if it is not export an new certificate from keystore with the following command:
 `keytool -export -alias tomcat -file GIT_HOME/geodashboard/geodashboard-web/src/test/resources/tomcat.crt -keystore GIT_HOME/geodashboard/geodashboard-web/src/test/resources/keystore.ks -storepass 2v8hVW2rPFncN6m`
 
-2. Copy the exported certificate to your local Java Home:
-`keytool -importcert -alias tomcat -file GIT_HOME/geodashboard/geodashboard-web/src/test/resources/tomcat.crt -keystore JAVA_HOME/jre/lib/security/cacerts`
-
-3. Enter the keystore password (default is "changeit").
+2. Add the certificate as a trusted source into the keystore of your JVM:
+`keytool -importcert -alias tomcat -file GIT_HOME/geodashboard/geodashboard-web/src/test/resources/tomcat.crt -keystore JAVA_HOME/jre/lib/security/cacerts -storepass changeit`
 
 _**NOTE:** Change GIT_HOME and JAVA_HOME in the terminal commands above to your match your system._
