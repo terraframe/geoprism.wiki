@@ -8,7 +8,7 @@ This is a step that is needed to make HTTPS requests from a Sandbox to the Geose
 1. Get the certificate used by tomcat for SSL.  "tomcat.crt" should already be included in the GIT repository at GIT_HOME/geodashboard/geodashboard-web/src/test/resources/tomcat.crt, but if it is not export an new certificate from keystore with the following command:
 `keytool -export -alias tomcat -file GIT_HOME/geodashboard/geodashboard-web/src/test/resources/tomcat.crt -keystore GIT_HOME/geodashboard/geodashboard-web/src/test/resources/keystore.ks -storepass 2v8hVW2rPFncN6m`
 
-2. Add the certificate as a trusted source into the keystore of your JVM:
+2. Add the certificate into the keystore of your JVM:
 `keytool -importcert -alias tomcat -file GIT_HOME/geodashboard/geodashboard-web/src/test/resources/tomcat.crt -keystore JAVA_HOME/jre/lib/security/cacerts -storepass changeit`
 
 _**NOTE:** Change GIT_HOME and JAVA_HOME in the terminal commands above to your match your system._
