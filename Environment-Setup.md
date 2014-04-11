@@ -1,3 +1,5 @@
+This page can be referenced for local environment configuration steps that may be needed to get Geodashboard running correctly.
+
 
 ### Setting up a local security certificate for running https requests through geoserver-manager/Geoserver REST API from Sandbox.java
 
