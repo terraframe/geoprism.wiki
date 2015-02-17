@@ -30,7 +30,7 @@ _**NOTE:** Change GIT_HOME and JAVA_HOME in the terminal commands above to your 
 
 
 
-
+# Mac
 For mac you can find your JAVA_HOME by running this command:
 /usr/libexec/java_home
 
