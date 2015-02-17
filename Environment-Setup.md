@@ -24,3 +24,18 @@ _**Note:** There are two options depending on if tomcat.crt exits in /geodashboa
 **}**
 
 _**NOTE:** Change GIT_HOME and JAVA_HOME in the terminal commands above to your match your system._
+
+
+
+
+
+
+
+For mac you can find your JAVA_HOME by running this command:
+/usr/libexec/java_home
+
+On my system (Maverick) the commands outputs:
+/System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home
+
+Set your -keystore to:
+/System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home/lib/security/cacerts
