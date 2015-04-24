@@ -41,3 +41,7 @@ Set your -keystore to:
 /System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home/lib/security/cacerts
 
 `sudo keytool -importcert -alias tomcat -file /Users/nathan/git/geodashboard/geodashboard-web/src/test/resources/tomcat.crt -keystore /System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home/lib/security/cacerts -storepass changeit`
+
+
+# Create of certificate if needed
+keytool -genkey -alias tomcat -keyalg RSA -keystore tomcat.jks -keysize 2048 -sigalg "SHA512withRSA" -storepass 2v8hVW2rPFncN6m
