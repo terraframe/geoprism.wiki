@@ -45,7 +45,7 @@ Set your -keystore to:
 
 ## How to gen a new private-public key if needed
 1. Delete the existing pair in the keystore:
-keytool -delete -alias tomcat -keystore GIT_HOME/geodashboard/geodashboard-web/src/test/resources/keystore.ks -storepass 2v8hVW2rPFncN6m
+`keytool -delete -alias tomcat -keystore GIT_HOME/geodashboard/geodashboard-web/src/test/resources/keystore.ks -storepass 2v8hVW2rPFncN6m`
 
 2. Generate a new key pair
-keytool -genkey -alias tomcat -keyalg RSA -keystore GIT_HOME/geodashboard/geodashboard-web/src/test/resources/keystore.ks -keysize 2048 -sigalg "SHA512withRSA" -storepass 2v8hVW2rPFncN6m
+`keytool -genkey -alias tomcat -keyalg RSA -keystore GIT_HOME/geodashboard/geodashboard-web/src/test/resources/keystore.ks -keysize 2048 -sigalg "SHA512withRSA" -storepass 2v8hVW2rPFncN6m`
