@@ -43,5 +43,9 @@ Set your -keystore to:
 `sudo keytool -importcert -alias tomcat -file /Users/nathan/git/geodashboard/geodashboard-web/src/test/resources/tomcat.crt -keystore /System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home/lib/security/cacerts -storepass changeit`
 
 
-## How to create a new certificate if needed
-keytool -genkey -alias tomcat -keyalg RSA -keystore keystore.ks -keysize 2048 -sigalg "SHA512withRSA" -storepass 2v8hVW2rPFncN6m
+## How to gen a new private-public key if needed
+1. Delete the existing pair in the keystore:
+keytool -delete -alias tomcat -keystore GIT_HOME/geodashboard/geodashboard-web/src/test/resources/keystore.ks -storepass 2v8hVW2rPFncN6m
+
+2. Generate a new key pair
+keytool -genkey -alias tomcat -keyalg RSA -keystore GIT_HOME/geodashboard/geodashboard-web/src/test/resources/keystore.ks -keysize 2048 -sigalg "SHA512withRSA" -storepass 2v8hVW2rPFncN6m
