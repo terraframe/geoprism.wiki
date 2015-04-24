@@ -44,4 +44,4 @@ Set your -keystore to:
 
 
 ## How to create a new certificate if needed
-keytool -genkey -alias tomcat -keyalg RSA -keystore tomcat.jks -keysize 2048 -sigalg "SHA512withRSA" -storepass 2v8hVW2rPFncN6m
+keytool -genkey -alias tomcat -keyalg RSA -keystore keystore.ks -keysize 2048 -sigalg "SHA512withRSA" -storepass 2v8hVW2rPFncN6m
