@@ -40,6 +40,8 @@ On my system (Maverick) the commands outputs:
 Set your -keystore to:
 /System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home/lib/security/cacerts
 
+**Nathan's Java 6:**
+
 `sudo keytool -importcert -alias tomcat -file /Users/nathan/git/geodashboard/geodashboard-web/src/test/resources/tomcat.crt -keystore /System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home/lib/security/cacerts -storepass changeit`
 
 
