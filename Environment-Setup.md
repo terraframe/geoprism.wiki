@@ -45,7 +45,7 @@ Set your -keystore to:
 
 **Richard's Java 8:**
 
-sudo keytool -importcert -alias tomcat -file /Users/terraframe/git/geodashboard/geodashboard-web/src/test/resources/tomcat.crt -keystore /Library/Java/JavaVirtualMachines/jdk1.8.0_45.jdk/Contents/Home/jre/lib/security/cacerts -storepass changeit
+`sudo keytool -importcert -alias tomcat -file /Users/terraframe/git/geodashboard/geodashboard-web/src/test/resources/tomcat.crt -keystore /Library/Java/JavaVirtualMachines/jdk1.8.0_45.jdk/Contents/Home/jre/lib/security/cacerts -storepass changeit`
 
 ## How to gen a new private-public key
 1. Delete the existing pair in the keystore:
