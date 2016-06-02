@@ -82,3 +82,34 @@ Select all of the projects to import and make sure that "Search for nested proje
 # Configure Projects
 
 ### Configure the database properties
+
+For running the test suite in the geoprism-server project, modify the file
+
+    server.properties
+
+And modify the properties
+
+    user=geoprism
+    password=geoprism
+    databaseName=geoprism
+
+Log into the database as the root user, which is probably "postgres" in your development database.
+
+    psql -U postgres -d postgres -h localhost -p 5432
+
+Create the database
+
+    create database geoprism;
+
+Switch to the new database
+
+    \connect geoprism
+
+Create the geoprism database user
+
+    CREATE USER geoprism ENCRYPTED PASSWORD 'geoprism';
+
+Logout and login to the geoprism database as the geoprism user
+    
+    \q
+    psql -U geoprism -d geoprism -h localhost -p 5432
