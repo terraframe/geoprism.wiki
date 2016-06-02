@@ -60,9 +60,25 @@ In Eclipse:
 
     File -> Import -> Git -> Projects From Git -> Clone URI
 
-Set the URI to:
+Set:
 
-    git@github.com:terraframe/geoprism.git
+    URI: git@github.com:terraframe/geoprism.git
+    Host: github.com
+    Repository path: terraframe/geoprism.git
+    User: git
 
 Click "Next". Follow the wizard, and when asked to select projects to import select the following (at a minimum):
 
+* dev
+* master
+
+Click to download the repository
+
+Select "Import existing projects"
+
+Select all of the projects to import and make sure that "Search for nested projects" is checked.
+
+
+# Configure Projects
+
+### Configure the database properties
