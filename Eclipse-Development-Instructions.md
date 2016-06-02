@@ -118,7 +118,7 @@ Create the geoprism database user
 
 Create a new maven build and define the following
 
-    goals: clean install -P cargo-run-debug
+    goals: clean install -P geoprism-cargo-run-debug
     params: configuration.dir
 
 Define the base directory
