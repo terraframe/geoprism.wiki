@@ -55,3 +55,14 @@ and then
     Maven -> Discovery -> Open Catalog. Search for buildhelper (by Sonatype)
 
 # Download and Configure GeoPrism
+
+In Eclipse:
+
+    File -> Import -> Git -> Projects From Git -> URI
+
+Set the URI to:
+
+    git@github.com:terraframe/geoprism.git
+
+Click "Next". Follow the wizard, and when asked to select projects to import select the following (at a minimum):
+
