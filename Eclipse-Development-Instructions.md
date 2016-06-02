@@ -114,6 +114,21 @@ Create the geoprism database user
     CREATE USER geoprism ENCRYPTED PASSWORD 'geoprism';
 
 
+### Configure maven build
+
+Create a new maven build and define the following
+
+    goals: clean install -P cargo-run-debug
+    params: configuration.dir
+
+Define the base directory
+
+    ${workspace_loc:/geoprism}
+
+Add a new parameter
+
+    Name: configuration.dir
+    Value: ${workspace_loc:/geoprism-platform}/Customer_projects/<Project Config Directory>
 
 
     
