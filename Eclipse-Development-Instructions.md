@@ -113,10 +113,6 @@ Create the geoprism database user
 
     CREATE USER geoprism ENCRYPTED PASSWORD 'geoprism';
 
-Logout and login to the geoprism database as the geoprism user
-    
-    \q
-    psql -U geoprism -d geoprism -h localhost -p 5432
 
 
 
