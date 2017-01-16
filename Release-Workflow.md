@@ -1,6 +1,6 @@
 This document describes how to perform a Geoprism release.
 
-Follow the steps for Runway release:
+Follow the steps for Runway release except perform them on the Geoprism project:
 https://github.com/terraframe/Runway-SDK/wiki/Runway-Release
 
 In addition:
