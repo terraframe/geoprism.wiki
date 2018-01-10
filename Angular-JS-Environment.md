@@ -6,6 +6,6 @@ In general, our maven tasks should automatically compile the ng2 source. If for 
 
 1. Install nodejs
 2. cd to the ng2 directory in you web project
-3. From command line run `npm install`
+3. From command line run `npm install`. This will automatically pull all our project's dependencies using the npm package manager.
 4. Install typings (https://www.npmjs.com/package/typings)
 5. You can now compile the angular source code with `npm run build`
