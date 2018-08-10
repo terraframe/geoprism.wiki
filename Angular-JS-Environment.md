@@ -1,7 +1,12 @@
-This page will explain how to get an Angular JS environment setup suitable for development on Geoprism.
+## Running a local dev front-end environment for Angular 2+
+GeoPrism uses the cargo-run launch to start a local dev server. To develop in a local Angular 2+ environment you must:
+1. make sure ng2-dev is added to the list of profiles in the launch. 
+2. CD into the geoprism/geoprism-web/src/main/ng2 dirctory and run 'npm run build'.
 
-(TODO still incomplete)
+This should result in your Angular 2+ source being read on localhost so you can see changes without having to restart the server.
 
+
+## Compiling Angular 2+ source manually
 In general, our maven tasks should automatically compile the ng2 source. If for some reason you need to compile it manually, here's how you can from command line:
 
 1. Install nodejs (should come with npm)
